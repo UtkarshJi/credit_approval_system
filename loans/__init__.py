@@ -1,0 +1,3 @@
+"""
+Loans app package.
+"""

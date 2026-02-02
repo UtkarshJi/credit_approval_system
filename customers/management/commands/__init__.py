@@ -1,0 +1,3 @@
+"""
+customers.management.commands package.
+"""
